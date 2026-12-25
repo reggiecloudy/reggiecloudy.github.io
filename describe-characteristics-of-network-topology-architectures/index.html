@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Describe Characteristics of Network Topology Architectures | DevDan</title><meta name="description" content="Modern network topology is one of the most difficult things to define. This is because the needs and requirements of enterprises differ. Even within the same enterprise, the…"><link rel="canonical" href="https://danielawele.link/describe-characteristics-of-network-topology-architectures/">
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/css/site.css">
+<meta property="og:type" content="article"><meta property="og:title" content="Describe Characteristics of Network Topology Architectures"><meta property="article:published_time" content="2025-08-27"><meta property="og:description" content="Modern network topology is one of the most difficult things to define. This is because the needs and requirements of enterprises differ. Even within the same enterprise, the…"><meta property="og:image" content="https://danielawele.link/wp-content/uploads/2025/08/Google_AI_Studio_2025-08-23T21_46_56.434Z.png"></head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-inner"><a class="brand" href="/">DevDan<span>.</span></a><nav aria-label="Primary"><a href="/">Home</a><a href="/blog/" aria-current="page">Blog</a><a href="/about/">About</a></nav><a class="header-link" href="https://www.linkedin.com/in/daniel-obi-nwosu/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></header>
+<main id="main"><div class="article-shell"><a class="back-link" href="/blog/">← All articles</a><header class="article-header"><div class="article-kicker"><span class="tag">CCNA Prep</span><time datetime="2025-08-27">August 27, 2025</time></div><h1>Describe Characteristics of Network Topology Architectures</h1><div class="byline">By Daniel</div></header><figure class="article-cover"><img src="/wp-content/uploads/2025/08/Google_AI_Studio_2025-08-23T21_46_56.434Z.png" alt="You are currently viewing Describe Characteristics of Network Topology Architectures" decoding="async"></figure><div class="prose article-body" id="article-body">
+<!-- ARTICLE CONTENT START -->
+
+	
+<h2>Definition of Network Topology Architecture</h2>
+
+
+
+<p>Modern network topology is one of the most difficult things to define. This is because the needs and requirements of enterprises differ. Even within the same enterprise, the needs, and requirements may also fluctuant. Tailoring a network design that an enterprise will trust demands not only technical expertise but also years of practical experience on the part of the network engineer.</p>
+
+
+
+<p>So, we will state again that, this is not a tutorial, these topics where covered in detail in <strong><em><a href="https://youtu.be/PvyEcLhmNBk?si=hOowLKL6wE6Pka4e" target="_blank" rel="noopener noreferrer">Jeremy IT Lab </a><a href="https://youtu.be/PvyEcLhmNBk?si=hOowLKL6wE6Pka4e" target="_blank" rel="noopener noreferrer">LAN</a><a href="https://youtu.be/PvyEcLhmNBk?si=hOowLKL6wE6Pka4e" target="_blank" rel="noopener noreferrer"> Architectures</a></em></strong>, <em><a href="https://www.youtube.com/watch?v=_S3greGajJA&amp;list=PLOSJE9vSDKMWVocdpIqFe3LMRDXxdmEjD&amp;index" target="_blank" rel="noopener noreferrer"><strong>Jeremy IT Lab </strong>Virtualization</a></em> &amp; Cloud and <strong><em><a href="https://youtu.be/BW3fQgdf4-w?si=ugaC9syfRrJTFZMO" target="_blank" rel="noopener noreferrer">Jeremy IT Lab WAN Architectures</a></em></strong> (you will definitely see some of his wordings here because I have listened to him a lot over the last two years).</p>
+
+
+
+<p>According to Cisco, <a href="https://www.cisco.com/site/us/en/learn/topics/networking/what-is-network-topology.html" target="_blank" rel="noopener noreferrer"><em>network topology</em></a> is</p>
+
+
+
+<blockquote>
+<p>… used to describe the physical and logical structure of a network. It maps the way different nodes on a network — including switches and routers — are placed and interconnected, as well as how data flows. Diagramming the locations of endpoints and service requirements helps determine the best placement for each node to optimize traffic flows. </p>
+</blockquote>
+
+
+
+<figure><img decoding="async" width="1024" height="498" src="/wp-content/uploads/2025/08/image-2-1024x498.png" alt="" srcset="/wp-content/uploads/2025/08/image-2-1024x498.png 1024w, /wp-content/uploads/2025/08/image-2-300x146.png 300w, /wp-content/uploads/2025/08/image-2-768x374.png 768w, /wp-content/uploads/2025/08/image-2-1536x747.png 1536w, /wp-content/uploads/2025/08/image-2.png 1690w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy"></figure>
+
+
+
+<p>In the design of network topologies, the architecture chosen is never arbitrary. This is because these deployments can be resource intensive; especially on the financial side; however it is shaped directly by the specific needs of the enterprise. These needs differ significantly depending on the size of the organization, its departments, its geographic distribution, available budget, and the regulatory or compliance environment in which it operates. At the top of these considerations are four core drivers, <strong><a href="https://www.youtube.com/watch?v=3BWo8AdL6mc&amp;t" target="_blank" rel="noopener noreferrer"><em>stability, speed, scalability, and security</em></a></strong>.</p>
+
+
+
+<h2>Technical Definitions</h2>
+
+
+
+<h3>1.2.a Two-tier</h3>
+
+
+
+<figure><img loading="lazy" decoding="async" width="1024" height="714" src="/wp-content/uploads/2025/08/image-3-1024x714.png" alt="" srcset="/wp-content/uploads/2025/08/image-3-1024x714.png 1024w, /wp-content/uploads/2025/08/image-3-300x209.png 300w, /wp-content/uploads/2025/08/image-3-768x535.png 768w, /wp-content/uploads/2025/08/image-3.png 1072w" sizes="(max-width: 1024px) 100vw, 1024px"></figure>
+
+
+
+<p>The two-tier architecture, also known as a collapsed core design, consists of two hierarchical layers: the access layer and the core/distribution layer. It omits the dedicated center layer found in a three-tier design, making it a simpler and more cost-effective option.</p>
+
+
+
+<p>At the access layer, end devices such as servers, desktop computers, wireless LAN controllers, access points, IoT devices, IP phones, and printers connect directly to the access switches located on each floor. These switches provide the first point of connectivity and aggregation for users and devices. They usually have comparatively higher port density and often provides features such as Power over Ethernet (PoE), port security, Dynamic ARP Inspection (DAI), and Quality of Service (QoS) marking to prioritize critical traffic.</p>
+
+
+
+<p>Traffic from the access switches is forwarded upward to the distribution layer, which aggregates connections from all access layer switches. The distribution layer is where we configure network policies such as Access Control Lists (ACLs), redundancy protocols like HSRP or VRRP, and provides uplinks to external services including the WAN, internet, or enterprise data centers.</p>
+
+
+
+<p>The trade-off, however, is that performance can be limited. When Layer 2 switches are used at the access layer, there will be redundant links blocked by the Spanning Tree Protocol (STP), reducing overall efficiency. By contrast, deploying Layer 3 switches or routers at the access layer allows the use of Equal-Cost Multi-Path (ECMP), enabling multiple active paths and improving throughput. This makes the design more resilient and better suited to larger enterprise branches, where redundancy and traffic handling are critical. Another advantage is that the access and distribution layers can be expanded independently, allowing the network to scale in a more flexible way to meet growing business demands.</p>
+
+
+
+<p>The switches used at the access and distribution layers in a two-tier network are generally simpler and less expensive and does not come with core application centric functions. This makes them easier to manage, more cost-effective to deploy, and well suited to locations where only enterprise grade connectivity and aggregation are required. In many cases, organizations adopt a two-tier model not just to save money but because it matches the exact operational needs of the site its being deployed to, whether it be a small headquarters, a branch office, or a retail environment.</p>
+
+
+
+<h3>1.2.b Three-tier</h3>
+
+
+
+<figure><img loading="lazy" decoding="async" width="817" height="787" src="/wp-content/uploads/2025/08/image-4.png" alt="" srcset="/wp-content/uploads/2025/08/image-4.png 817w, /wp-content/uploads/2025/08/image-4-300x289.png 300w, /wp-content/uploads/2025/08/image-4-768x740.png 768w" sizes="(max-width: 817px) 100vw, 817px"></figure>
+
+
+
+<p>The three-tier LAN design is built around three hierarchical layers: the access layer, the distribution layer, and the core layer. This model is widely used in large enterprises, universities, and organizations with multiple buildings or departments because it delivers scalability, resilience, and performance. <a href="https://www.cisco.com/c/dam/global/en_ca/solutions/strategy/docs/sbaGov_nexus7000Dguide_new.pdf" target="_blank" rel="noopener noreferrer">Cisco generally recommends introducing a core layer when a network has more than three distribution layers within a single location.</a></p>
+
+
+
+<p>At the access layer, end devices such as computers, printers, IP phones, cameras, IoT devices, and wireless access points connect to access switches. These switches provide user connectivity, enforce port-level security, support Power over Ethernet (PoE) for IP phones and access points, and apply basic Quality of Service (QoS) marking.</p>
+
+
+
+<p>The distribution layer sits above the access switches and aggregates their connections. It is the boundary between Layer 2 and Layer 3, where inter-VLAN routing is performed, and policies such as Access Control Lists (ACLs), route filtering, and redundancy protocols (HSRP, VRRP, GLBP) are applied. This layer also provides connectivity to external services such as WAN and data centers, ensuring that departmental traffic flows are efficiently managed.</p>
+
+
+
+<p>The core layer functions as the high-speed backbone of the network. Its primary purpose is fast and resilient transport between distribution blocks, avoiding CPU-intensive tasks such as packet filtering or QoS classification. All connections at this layer are Layer 3, which eliminates reliance on Spanning Tree Protocol (STP) and ensures continuous connectivity even if devices fail. By keeping the core focused purely on speed and redundancy, the network achieves stability and high availability at scale.</p>
+
+
+
+<p>The 3 layer architecture offers several key benefits. It is highly scalable, allowing new access and distribution blocks to be added as the enterprise grows. It is reliable, with redundancy at multiple levels so the network remains operational even if one component fails. It also delivers better performance, as the core layer provides dedicated bandwidth and reduces congestion between departments or sites.</p>
+
+
+
+<p>The trade-offs are increased cost and complexity, since the design requires very high-performance hardware, more interconnections, and greater expertise to deploy and maintain. For this reason, the three-tier model is most appropriate for large enterprises, universities, and organizations that require secure, high-speed connectivity across multiple sites and departments with room to grow.</p>
+
+
+
+<p><strong>NB:</strong> For smaller LANs, two tiers is sufficient, but as the size goes beyond the vendor requirement given by Cisco, you have to scale to a 3 tier for operational and management efficiency.</p>
+
+
+
+<h3>1.2.c Spine-leaf</h3>
+
+
+
+<p>This design was developed in respect to data center operations. Hence, we can say that is a data-center design. They are the foundation of what Cisco refers to as <a href="https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/white-paper-c11-743245.html" target="_blank" rel="noopener noreferrer"><strong><em>Massively Scalable Data Center Network Fabric</em></strong></a> (MSDC) designs. According to Cisco ….</p>
+
+
+
+<blockquote>
+<p>Massively Scalable Data Centers (MSDCs) are large data centers, with thousands of physical servers (sometimes hundreds of thousands), that have been designed to scale in size and computing capacity with little impact on the existing infrastructure. Environments of this scale have a unique set of network requirements, with an emphasis on application performance, network simplicity and stability, visibility, easy troubleshooting, and easy life-cycle management, etc. Examples of MSDCs are large web/cloud providers that host large distributed applications such as social media, e-commerce, gaming, Software as a Service (SaaS), Artificial Intelligence and Machine Learning (AI/ML) workloads, etc. These large web/cloud providers are often also referred to as hyper-scalers or cloud titans.</p>
+</blockquote>
+
+
+
+<p>The central focus of modern data center design is application performance. Today’s applications are built on modular deployments and microservices, where numerous smaller components must constantly interact across different physical servers. This generates heavy east-west traffic within the data center, far exceeding traditional north-south flows between users and the internet.</p>
+
+
+
+<p>Modern networks must be able to scale compute instances up or down on demand and support fast failover in case of bottlenecks or failures. Redundancy at the switching and routing layers ensures workloads can reroute instantly, a necessity for industries like finance, healthcare, and e-commerce where downtime is costly. Virtualization platforms such as Hyper-V and VMware ESXi further enhance resiliency, with features like vMotion enabling live migration of workloads without service disruption.</p>
+
+
+
+<p>Segmentation is equally vital. Technologies such as VLANs, VRFs, VXLANs, and micro-segmentation isolate tenants and microservices on shared infrastructure, maintaining both security and predictable performance.</p>
+
+
+
+<p>At the heart of this ecosystem is the spine-leaf fabric, designed for scalability, resiliency, and efficiency. Each leaf connects to every spine, creating a fully meshed network with predictable latency, uniform bandwidth, and multiple active paths. Unlike hierarchical designs, there are no lateral leaf-to-leaf or spine-to-spine links. End hosts connect only to leaves, ensuring consistency: every server is the same number of hops away from every other.</p>
+
+
+
+<p>External connectivity is provided through edge or boundary nodes, which allow controlled traffic to flow beyond the fabric. Security and segmentation are enforced using ACLs, VLAN/VRF boundaries, and VXLAN overlays, while routing protocols such as OSPF and BGP manage internal and external route propagation. This preserves both the integrity and efficiency of the fabric, enabling seamless and secure communication across modern enterprise and hyperscale data centers.</p>
+
+
+
+<h2>1.2.d Wide Area Network</h2>
+
+
+
+<p>A Wide Area Network (WAN) is a network that spans large geographic areas and connects multiple Local Area Networks (LANs). WANs are used by enterprises to link offices, data centers, and remote sites together. While the Internet itself can be seen as a WAN, the term is usually applied to private enterprise connections. In situations where traffic must move over public infrastructure like the Internet, VPNs are used to build secure, private WAN connections. Depending on geography, different WAN technologies are available, and what is considered “legacy” in one region may still be in use elsewhere.</p>
+
+
+
+<p>In practice, it is network service providers such as Bell, AT&amp;T, and others that deliver these WAN services over what are essentially private “digital highways.” They own and operate the backbone infrastructure, and in fact, many of them are also the main deployers of spine-leaf topologies at scale to support the enormous east-west traffic patterns across their networks.</p>
+
+
+
+<p>Because these backbones are shared by many customers, providers use network virtualization and segmentation to isolate traffic. This creates logically separate environments for each customer, commonly referred to as tenants. For example, twelve banks in Canada, alongside one hundred power stations, multiple insurance companies, and other organizations with WAN needs, may all run across the same physical backbone. Yet, through technologies such as VRFs, MPLS VPNs, or VXLAN overlays, each tenant remains fully isolated. No customer can view or interfere with another’s traffic, even though they are technically traversing the same infrastructure.</p>
+
+
+
+<p>For enterprises, the priority is usually to manage and secure their own internal networks, while leaving the actual branch-to-branch connectivity hand-off to their service provider partners. This division of responsibility allows companies to focus on application performance, policy, and security, while relying on carriers to guarantee the underlying connectivity across cities, provinces, or even continents. Some technologies used to archive this isolation includes:</p>
+
+
+
+<ul>
+<li><strong>WAN over Dedicated Connections (Leased Lines):</strong> <br>One of the earliest WAN technologies is the leased line, a dedicated physical link between two sites. Leased lines commonly use serial technologies with HDLC or PPP encapsulation. They are reliable but expensive, with long installation times and lower bandwidth compared to modern Ethernet WANs. For this reason, Ethernet delivered over fiber has become the more popular choice for enterprise WAN connections. In a traditional leased line setup, a hub-and-spoke topology is often used, where branch offices connect directly back to a central hub.<br><br></li>
+
+
+
+<li><strong>MPLS VPNs: </strong><br>Multi-Protocol Label Switching (MPLS) is a widely adopted service provider technology that allows enterprises to connect sites over a shared backbone. Service providers’ MPLS networks are shared infrastructures, but MPLS uses label switching to create VPNs that keep customer traffic isolated. Customer Edge (CE) routers connect to Provider Edge (PE) routers, while Provider (P) routers handle the internal forwarding of labeled packets. In a Layer 3 MPLS VPN, CE routers form routing adjacencies with PE routers using protocols such as OSPF. Routes from one CE are then advertised through the provider to the CE at another site, enabling seamless communication. In contrast, a Layer 2 MPLS VPN makes the provider’s backbone transparent. The CE routers appear directly connected in the same subnet, and if a routing protocol is used, the CE routers peer with each other as if no provider network existed. MPLS can be accessed through various underlying technologies, and segmentation is achieved through VRFs that ensure customers remain isolated from one another, even though thousands of tenants may share the same physical backbone.<br><br></li>
+
+
+
+<li><strong>Internet Connectivity:</strong> <br>Enterprises also connect to the Internet in a variety of ways. Traditional private WAN services such as leased lines and MPLS can be used to connect to a service provider’s Internet backbone. On the other hand, consumer technologies such as DSL and cable broadband are also used by some organizations, especially for branch offices. Increasingly, fiber-optic Ethernet is becoming the standard for both enterprise and consumer Internet access because of its ability to deliver high bandwidth over long distances. Connections can be single-homed, dual-homed, or multi-homed depending on how much redundancy and fault tolerance an organization requires.<br><br></li>
+
+
+
+<li><strong>Internet VPNs:</strong> <br>When the Internet is used as a WAN, there is no inherent security or traffic separation. Enterprises solve this by deploying VPNs. Site-to-Site VPNs using IPsec create encrypted tunnels between two routers, allowing secure communication between two sites. The tunnel encapsulates and encrypts the original packets, protecting them as they traverse the public Internet. However, IPsec tunnels only support unicast traffic, which limits the ability to run multicast-based protocols such as OSPF. To address this, enterprises often use GRE over IPsec, which adds flexibility by supporting multicast and broadcast traffic while still maintaining encryption with IPsec. A more advanced solution is DMVPN (Dynamic Multipoint VPN), a Cisco-developed technology that simplifies configuration. Instead of manually creating a full mesh of tunnels between all sites, routers build IPsec tunnels dynamically when communication is needed. This provides the efficiency of direct spoke-to-spoke communication with the simplicity of a hub-and-spoke design.<br><br></li>
+
+
+
+<li><strong>Site-to-Site vs Remote-Access VPNs: </strong><br>Site-to-site VPNs provide permanent, encrypted connectivity between two or more locations, typically using IPsec. They allow entire offices to securely exchange data across the Internet and are ideal for interconnecting branch sites, data centers, or headquarters. Remote-access VPNs, by contrast, are designed for individual users. These VPNs typically use TLS (formerly SSL), the same protocol that secures HTTPS, to create on-demand encrypted tunnels from a single device into the enterprise network. Client software such as Cisco AnyConnect, installed on laptops or mobile devices, connects securely to a corporate firewall or router acting as the VPN server. This approach is especially well-suited for employees and contractors working from home or other untrusted networks, enabling them to safely access internal company resources wherever they are.<br></li>
+</ul>
+
+
+
+<h2>1.2.e Small office/home office (SOHO)</h2>
+
+
+
+<figure><img loading="lazy" decoding="async" width="1024" height="135" src="/wp-content/uploads/2025/08/image-6-1024x135.png" alt="" srcset="/wp-content/uploads/2025/08/image-6-1024x135.png 1024w, /wp-content/uploads/2025/08/image-6-300x40.png 300w, /wp-content/uploads/2025/08/image-6-768x102.png 768w, /wp-content/uploads/2025/08/image-6-1536x203.png 1536w, /wp-content/uploads/2025/08/image-6.png 1625w" sizes="(max-width: 1024px) 100vw, 1024px"></figure>
+
+
+
+<p>A SOHO network is the setup used in small offices, home offices, or even households with only a few devices. It doesn’t have to be a formal office—any small space with internet-connected devices qualifies. Unlike enterprises that use multiple dedicated appliances, SOHO networks usually rely on a single home router that combines routing, switching, firewalling, wireless access, and sometimes modem functions. This makes them simple and affordable but also more limited in performance and security.</p>
+
+
+
+<p>With the rise of remote work, SOHO networks often serve as the bridge between employees and enterprise systems. Because this traffic may cross the open internet, companies add extra layers of protection. VPN tunnels are used to encrypt communications end to end. Multi-factor authentication ensures users are properly verified. Zero Trust models demand that every request be authenticated, even within the VPN. </p>
+
+
+
+<p>SOHO networks are essential for remote work and small setups, offering convenience through a single all-in-one device.</p>
+
+
+
+<h2>1.2.f On-premises and cloud</h2>
+
+
+
+<p>Cloud computing marks a major departure from traditional on-premises and co-location models. In the past, organizations had to purchase servers, networking gear, storage, and the physical environment—including space, power, and cooling—then manage it all themselves. Co-location provided some relief by renting space in third-party data centers, but responsibility for equipment upkeep still remained with the customer. The rise of cloud computing transformed this model by enabling IT resources to be consumed as services, rather than owned and operated directly.</p>
+
+
+
+<p>In modern times, the default deployment model in practice is hybrid. Even organizations that maintain significant on-premises infrastructure are, at a minimum, using cloud services such as Microsoft 365, making “pure on-prem” environments increasingly rare. Hybrid cloud has become the de facto reality—combining local infrastructure with public cloud platforms to balance flexibility, scalability, and compliance requirements.</p>
+
+
+
+<p>At its foundation, cloud computing is defined by five key traits: on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service. These capabilities make it possible to dynamically scale resources, support diverse devices, and pay only for what is consumed.</p>
+
+
+
+<p>However, the shift from on-premises to hybrid and cloud brings with it a heightened focus on security. Protecting data and ensuring trust across multiple environments—whether local servers, SaaS platforms, or public cloud infrastructure—has become one of the central priorities for modern IT strategy. We will explore these security considerations in greater detail as we progress in this section.</p>
+
+
+
+<p>Services in the cloud are generally delivered in three layers. </p>
+
+
+
+<ul>
+<li><strong><em>Software as a Service (SaaS)</em></strong> provides fully managed applications such as Microsoft 365, Gmail, or Salesforce, where users simply consume the application without managing the underlying infrastructure. <br><br></li>
+
+
+
+<li><strong><em>Platform as a Service (PaaS) </em></strong>gives developers an environment to build and deploy applications without worrying about the operating system or servers, with examples such as AWS Lambda or Google App Engine. <br><br></li>
+
+
+
+<li><strong><em>Infrastructure as a Service (IaaS)</em></strong> offers the most flexibility by allowing organizations to rent virtualized infrastructure such as servers, storage, and networking, while maintaining control of the operating systems and applications themselves. Examples include AWS EC2 and Microsoft Azure virtual machines.</li>
+</ul>
+
+
+
+<p>Cloud computing can also be deployed in four different models. </p>
+
+
+
+<ul>
+<li><strong><em>A private cloud</em></strong> is dedicated to a single organization and may be managed internally or by a third party, providing the same services as public cloud but restricted to one entity. <br><br></li>
+
+
+
+<li><strong><em>A community cloud</em></strong> is shared by organizations with common requirements, such as compliance or mission goals, though it is less common. <br><br></li>
+
+
+
+<li><strong><em>Public cloud</em></strong> is the most widely used model and is available to the general public, with providers like AWS, Microsoft Azure, and Google Cloud Platform leading the space. Hybrid cloud is a combination of two or more models, enabling workloads to move between private and public clouds to balance scalability, cost, and flexibility.</li>
+</ul>
+
+
+
+<p>To connect securely with public clouds, enterprises typically use private WAN services or encrypted VPN tunnels over the internet. This ensures sensitive data remains protected when moving between on-premises systems and cloud environments. Security measures such as IPSec VPNs and private connectivity options provide enterprises with confidence that their traffic is safeguarded.</p>
+
+
+
+<p>The benefits of cloud computing are substantial. Organizations reduce capital expenditures by avoiding large upfront investments in hardware and data centers. Services can scale globally, with resources provisioned from locations close to users. The cloud also enables speed and agility, allowing IT teams to launch resources in minutes instead of weeks. Productivity increases as staff spend less time managing physical hardware, while reliability improves through built-in redundancy and disaster recovery capabilities.</p>
+
+
+
+<p>In summary, cloud computing provides a flexible, scalable, and cost-effective way to deliver IT services. Its defining characteristics, layered service models, and deployment options give organizations the tools to meet modern demands for performance and security.</p>
+
+
+
+<p></p>
+
+
+<!-- ARTICLE CONTENT END -->
+</div><div class="article-end"><a class="button secondary" href="/blog/">← Browse all articles</a></div></div></main>
+<footer class="site-footer"><div class="shell footer-inner"><div><a class="brand" href="/">DevDan<span>.</span></a><p>Learning, building and documenting.</p></div><div class="footer-links"><a href="/blog/">All articles</a><a href="/about/">About</a><a href="/feed.xml">RSS</a><a href="https://www.linkedin.com/in/daniel-obi-nwosu/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></footer>
+<script src="/assets/js/site.js" defer></script></body></html>

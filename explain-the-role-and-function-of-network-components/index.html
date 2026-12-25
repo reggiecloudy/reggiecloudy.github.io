@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explain the Role and Function of Network Components | DevDan</title><meta name="description" content="Now, we are picking the first topic in the CCNA blueprint provided by Cisco as my first topic of discussion. Mind you, this is not a tutorial ( … go to Jeremy IT Lab for that). We…"><link rel="canonical" href="https://danielawele.link/explain-the-role-and-function-of-network-components/">
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/css/site.css">
+<meta property="og:type" content="article"><meta property="og:title" content="Explain the Role and Function of Network Components"><meta property="article:published_time" content="2025-08-22"><meta property="og:description" content="Now, we are picking the first topic in the CCNA blueprint provided by Cisco as my first topic of discussion. Mind you, this is not a tutorial ( … go to Jeremy IT Lab for that). We…"><meta property="og:image" content="https://danielawele.link/wp-content/uploads/2025/08/devices.png"></head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-inner"><a class="brand" href="/">DevDan<span>.</span></a><nav aria-label="Primary"><a href="/">Home</a><a href="/blog/" aria-current="page">Blog</a><a href="/about/">About</a></nav><a class="header-link" href="https://www.linkedin.com/in/daniel-obi-nwosu/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></header>
+<main id="main"><div class="article-shell"><a class="back-link" href="/blog/">← All articles</a><header class="article-header"><div class="article-kicker"><span class="tag">CCNA Prep</span><time datetime="2025-08-22">August 22, 2025</time></div><h1>Explain the Role and Function of Network Components</h1><div class="byline">By Daniel</div></header><figure class="article-cover"><img src="/wp-content/uploads/2025/08/devices.png" alt="You are currently viewing Explain the Role and Function of Network Components" decoding="async"></figure><div class="prose article-body" id="article-body">
+<!-- ARTICLE CONTENT START -->
+
+	
+<p>Now, we are picking the first topic in the CCNA blueprint provided by Cisco as my first topic of discussion. Mind you, this is not a tutorial ( … go to<strong><em> <a href="https://www.youtube.com/watch?v=H8W9oMNSuwo&amp;list=PLhTW6Fulbw1Tqaa9cTEpAZo86TCO6xfYS">Jeremy IT </a>Lab</em></strong> for that). We are going to be using a university as a case study to show how these devices play a role in their environment. For random reasons, we will be using a popular university in United States of America as a case study. <strong><em><a href="https://en.wikipedia.org/wiki/University_of_Washington">“The University of Washington (UW)</a>“</em></strong>, established in 1861, is among the oldest universities on the U.S. West Coast. Its main campus in Seattle covers 700 acres, complemented by satellite campuses in Tacoma and Bothell, and includes more than 500 buildings. As of fall 2024, UW has an enrollment of about 51,719 students – 35,397 undergraduates and 16,322 postgraduates. With a workforce of over 34,600 across its campuses and health system, it stands as one of the largest institutions in the region. For simplicity’s sake, we will assume that they own all of their networking equipment, they don’t use “other people’s datacenter” (<em><strong>i.e., cloud … do you feel the sarcasm here</strong></em> … just kidding).</p>
+
+
+
+<p>Pretend for a few minutes you are a network engineer working in this environment, you need devices and systems that will carry internet connectivity across the Seattle campus’s 700 acres, connect the branch campuses, network 500 buildings, provision services such as email, Wi-Fi in addition to making sure that the network is stable and available for educational content delivery to over 100 thousand people !!! Daily !!!</p>
+
+
+
+<p>We will be discussing the devices that makes these possible but first, we need to define some basic technical networking terms.</p>
+
+
+
+<h2>What is a Network?</h2>
+
+
+
+<p>Every time you want to use Airdrop and Bluetooth on your phones, when those two devices’ pair, they form a network. Also, let’s assume, you use any type of computer cable to connect just two computers, that, in is basic form is a network.</p>
+
+
+
+<p>Borrowing a few words from the networking gurus in Cisco,</p>
+
+
+
+<blockquote>
+<p><strong><em><a href="https://www.cisco.com/c/en_au/solutions/enterprise-networks/what-is-computer-networking.html">Computer networking refers to connected computing devices (such as laptops, desktops, servers, smartphones, and tablets) and an ever-expanding array of IoT devices (such as cameras, door locks, doorbells, refrigerators, audio/visual systems, thermostats, and various sensors) that communicate with one another</a></em></strong>.</p>
+</blockquote>
+
+
+
+<p></p>
+
+
+
+<h2>1.1 Explain the role and function of network components</h2>
+
+
+
+<h3>1.1.a Routers: </h3>
+
+
+
+<p>This is the networking device that inter-connects different networks and direct traffic to predefined or configured paths, thus deterministically directing data traffic between these networks.<br><br><strong><em><a href="https://www.juniper.net/us/en/research-topics/what-is-a-router.html">Juniper website</a> </em></strong>defines it comprehensively thus;</p>
+
+
+
+<blockquote>
+<p>“Routers allow devices to connect and share data over the Internet or an intranet. A router is a gateway that passes data between one or more local area networks (LANs). Routers use the Internet Protocol (IP) to send IP packets containing data and IP addresses of sending and destination devices located on separate local area networks. Routers reside between these LANs where the sending and receiving devices are connected. Devices may be connected over multiple router “hops” or may reside on separate LANs directly connected to the same router. </p>
+
+
+
+<p>Once an IP packet from a sending device reaches a router, the router identifies the packet’s destination and calculates the best way to forward it there. The router maintains a set of route-forwarding tables, which are rules that identify how to forward data to reach the destination device’s LAN. A router will determine the best router interface (or next hop) to send the packet closer to the destination device’s LAN. Once a device sends an IP packet, routers determine that packet’s best route over the Internet or intranet to reach its destination most efficiently and in accordance with quality-of-service agreements.”</p>
+</blockquote>
+
+
+
+<h3>1.1.b Layer 2 and Layer 3 Switches:</h3>
+
+
+
+<p>Before distinguishing between Layer 2 and Layer 3 switches, it is important to remember that a <strong>switch</strong> is a networking device that connects hosts within the same Local Area Network (LAN)—this is the fundamental role of a <strong>Layer 2 switch</strong>. A <strong>Layer 3 switch</strong>, on the other hand, adds routing functionality, allowing it to manage traffic not only within the LAN but also between different networks and Virtual Local Area Networks (VLANs), similar to the way a router operates. In simple terms, a Layer 3 switch combines the features of both a switch and a router in a single box and can be configured to perform both roles accordingly.</p>
+
+
+
+<h3>1.1.c Next-generation firewalls (NGFW) and Intrusion Prevention System (IPS):</h3>
+
+
+
+<p>A next-generation firewall is an advanced security device that goes beyond traditional firewalls. In addition to filtering traffic based on ports and IP addresses, NGFWs can inspect traffic at the application level, detect and block malware, enforce user-based policies, and integrate with threat intelligence. They combine firewall, intrusion prevention, and sometimes even VPN and antivirus features into one system.<br><br>IPS is a security tool designed to monitor network traffic programmatically actively for suspicious activities or known attack patterns. Unlike intrusion detection systems (IDS), which only alert administrators, an IPS can be programmed or is programmed to automatically act such as blocking malicious traffic, resetting connections, or dropping harmful packets to stop threats in real time.<br></p>
+
+
+
+<h3>1.1.d Access points: </h3>
+
+
+
+<p>An access point is a networking device that allows wireless devices (like laptops, phones, and IoT devices) to connect to a wired LAN. It acts as a bridge between the wireless network and the wired infrastructure, extending network coverage and enabling mobility. This is the connection you find in public places such as coffee shops, airports, schools etc.<br></p>
+
+
+
+<h3>1.1.e Controllers (Cisco DNA Center and WLC)</h3>
+
+
+
+<p><strong><strong>Cisco DNA Center:</strong><span> A centralized network management and automation platform. It provides end-to-end visibility, policy-based configuration, AI-driven analytics, and automation across wired and wireless networks. It simplifies management by using intent-based networking, where administrators define what they want the network to do, and the system implements it.</span></strong></p>
+
+
+
+<p><strong>Wireless LAN Controller (WLC):</strong> A dedicated device or software that manages multiple wireless access points in an enterprise network. It centralizes tasks such as configuration, security, firmware updates, and load balancing. This ensures consistent policies, seamless roaming, and efficient use of wireless resources.</p>
+
+
+
+<h3>1.1.f Endpoints: </h3>
+
+
+
+<p>Endpoints are devices that connect to and use a network’s resources. They include user devices such as desktops, laptops, smartphones, and tablets, as well as IoT devices, printers, and servers.<br></p>
+
+
+
+<h3>1.1.g Servers: </h3>
+
+
+
+<p>Servers are powerful computers or virtual machines that provide shared resources, services, or applications to other devices (clients) on a network. They can have websites, manage databases, run applications, store files, handle email, or security services for users and the network alike.</p>
+
+
+
+<h3>1.1.h PoE: </h3>
+
+
+
+<p>Power Over Ethernet (PoE) is a technology that allows network cables to carry both data and electrical power to devices. This eliminates the need for separate power adapters. Common PoE-enabled devices include IP phones, wireless access points, and security cameras. It simplifies installation, reduces cabling costs, and provides centralized power management.</p>
+
+
+
+<h2>Our Network Diagram (Fake Network Diagram)</h2>
+
+
+
+<p>Let us design a felicitous network diagram based on the information available about the University of Washington from <em><strong><a href="https://en.wikipedia.org/wiki/University_of_Washington">Wikipedia</a></strong></em>. In networking, this kind of setup is referred to as a <strong>campus network</strong>—a standard enterprise architecture that is customized to fit the unique requirements of each organization. This is why the saying often applies in networking: <em>“no two networks are ever the same.”</em></p>
+
+
+
+<p>The university’s <strong>main location</strong> is in Seattle, which serves as the central hub of operations. In addition, there are <strong>branch campuses</strong> located in Tacoma and Bothell, all of which must be seamlessly interconnected to support collaboration and resource sharing.</p>
+
+
+
+<p>The scale of the university is significant, with over <strong>500 buildings</strong> distributed across its campuses. As of Fall 2024, the institution supports a student population of more than <strong>51,700</strong> and a workforce exceeding <strong>34,600 staff</strong> across both academic and health system operations.</p>
+
+
+
+<p>For the purpose of this design, we will assume that the university<strong> </strong>owns and manages all of its networking equipment internally, without reliance on external cloud services or third-party datacenters. This approach highlights the need for a robust, secure, and self-sufficient campus network infrastructure capable of supporting such a large academic and research community.</p>
+
+
+
+<figure><img decoding="async" width="833" height="818" src="/wp-content/uploads/2025/08/Screenshot-2025-08-22-190613.png" alt="" srcset="/wp-content/uploads/2025/08/Screenshot-2025-08-22-190613.png 833w, /wp-content/uploads/2025/08/Screenshot-2025-08-22-190613-300x295.png 300w, /wp-content/uploads/2025/08/Screenshot-2025-08-22-190613-768x754.png 768w" sizes="(max-width: 833px) 100vw, 833px" loading="lazy"></figure>
+
+
+
+<h4>Routers – The Campus Connectors</h4>
+
+
+
+<p>Routers are the traffic orchestrators of the UW network. At the Seattle main campus, a core router connects to the branch campuses in Tacoma and Bothell, making sure data travels deterministically between them. Without this router, each campus would be cut off from the others.</p>
+
+
+
+<p>Also notice in the diagram: each campus also has its own internal router. These routers manage traffic inside the campus network itself, deciding the predetermined/configured path for data to move between buildings (classrooms, labs, gyms, and offices). Together, the core router (between campuses) and the local routers (within campuses) ensure intercommunication with all the networks.</p>
+
+
+
+<h4>Switches – Inside the Campus</h4>
+
+
+
+<p>Switches act as the <strong>local connectors</strong> within each campus building. The aggregate the connections that are coming from end-hosts. In each building, they link student laptops and desktops to learning platforms; in labs, they connect research computers and specialized equipment; and in offices and gyms, they support staff systems and IoT devices. By managing all the traffic that stays within a building, switches ensure fast and reliable communication among nearby devices. </p>
+
+
+
+<p>Once data needs to leave the building, it is passed on to the campus router, which directs it to other buildings or campuses. This division of roles keeps the overall network structured, efficient, and easy to scale across hundreds of buildings.</p>
+
+
+
+<h4>Firewalls (IDS Role) – Guard at the Gate</h4>
+
+
+
+<p>At the edge of every campus, a <strong>firewall</strong> serves as the first line of defense, much like a security guard at the main gate. It examines all traffic entering or leaving the network, allowing safe communication while blocking known threats. Current known threatts include traffic from Russia, China, North Korea and Iran.</p>
+
+
+
+<p>In this setup, the firewalls also function as <strong>Intrusion Detection Systems (IDS)</strong>, monitoring traffic patterns for anything unusual. If suspicious activity is detected, the firewall alerts administrators so they can investigate and respond quickly. This ensures that harmful traffic is stopped at the perimeter before it reaches the university’s internal network.</p>
+
+
+
+<h4>IPS – Special Forces for Sensitive Data</h4>
+
+
+
+<p>Within the Seattle campus, the <strong>Top-Secret Government Research zone</strong> is safeguarded by an <strong>Intrusion Prevention System (IPS)</strong>, providing security beyond standard monitoring. Unlike an IDS, which only detects and alerts administrators about suspicious activity, the IPS actively intercepts and blocks malicious traffic in real time. This proactive defense ensures that sensitive research data, experiments, and government projects remain protected from cyberattacks. In effect, the IPS acts like a specialized security force, standing guard over the university’s most critical and confidential work.</p>
+
+
+
+<h4>Access Points – Wi-Fi Everywhere</h4>
+
+
+
+<p>Across more than 500 buildings at the University of Washington, <strong>Access Points (APs)</strong> deliver Wi-Fi so that students, staff, and researchers can connect without needing physical cables. In this scenario, there will be thousands of APs !!! In classrooms, APs enable laptops and tablets to access online learning resources; in labs, they support wireless research devices and collaboration tools; and in gyms or common areas, they keep smartphones and tablets connected for communication and campus services. By extending the wired network into the air, APs provide seamless wireless coverage, giving the university community the flexibility to stay connected while moving throughout the campus.</p>
+
+
+
+<h4>Controllers – The Command Center</h4>
+
+
+
+<p><strong><em>Cisco DNA Center:</em></strong> The University of Washington’s network spans over 500 buildings across three campuses, supporting more than 51,000 students and 34,000 staff. Each building likely contains multiple switches to handle the demands of classrooms, labs, offices, gyms, and research areas, easily amounting to several thousand switches in total, along with thousands of wireless access points. </p>
+
+
+
+<p>Managing such a large network manually, by logging into each switch, router, or access point one at a time, would be time-consuming, error-prone, and difficult to scale. Cisco DNA Centre addresses this by providing a single centralized platform for management and orchestration. From one console, network engineers can monitor the health of all devices across the entire university, configure policies once and push them consistently to every switch or access point, and roll out updates or security changes across the network without touching individual devices. </p>
+
+
+
+<p>For example, a policy that separates student Wi-Fi traffic from sensitive research networks can be applied to all 500 buildings instantly, rather than configured one device at a time. Likewise, a firmware update or configuration change can be staged and deployed across thousands of switches and access points in a coordinated way. In effect, Cisco DNA Centre turns what would be thousands of repetitive device-level tasks into centralized, orchestrated actions, ensuring consistency, reducing downtime, and simplifying the operation of one of the largest campus networks in the region.</p>
+
+
+
+<p><em><strong>Wireless LAN Controller (WLC):</strong></em> This is a wireless APs operational orchestrator. Wi-Fi runs on shared radio spectrum, so access points can “talk over” one another and create co-channel and adjacent-channel interference unless the radio environment is programmatically orchestrated. At the University of Washington, with thousands of APs across 500-plus buildings serving more than 51,000 students and 34,000 staff, a Wireless LAN Controller (WLC) provides that orchestration. </p>
+
+
+
+<p>The WLC continuously monitors RF conditions on each AP and automates on them things like channel selection, transmit power control, client load balancing, and airtime fairness to prevent RF clashing and keep performance stable. It also centralizes configuration and security by pushing SSIDs, authentication policies, and firmware updates to every AP, and it enables fast and secure roaming so users can move from lecture halls to libraries and gyms without drops. By coordinating the radio layer and the operational layer from one console, the WLC makes UW’s large wireless estate manageable, consistent, and reliable.</p>
+
+
+
+<h3>Endpoints </h3>
+
+
+
+<p>Endpoints are the everyday devices that bring the university’s network to life. For students, this includes laptops used in classrooms and libraries, tablets for coursework, and smartphones that connect throughout the campus. In the academic and research environment, endpoints also extend to lab desktops, specialized research IoT devices, and high-performance systems used for experiments and simulations. Faculty and staff rely on networked printers, administrative desktops, and HR workstations to carry out academic and operational tasks. Beyond this, the campus makes extensive use of IP cameras for security, smart locks for controlled access to sensitive areas, and connected classroom technologies that support modern teaching methods. These endpoints are the ultimate reason the network exists, and every router, switch, firewall, and controller in the architecture works together to ensure they remain secure, accessible, and reliable for daily academic, research, and administrative use.</p>
+
+
+
+<h3>Servers – The University’s Brain</h3>
+
+
+
+<p>Servers are the central brain of the university’s IT system, powering essential services for students, faculty, and staff. They host learning platforms with course materials, lecture recordings, and grades; provide researchers with secure access to valuable databases and archives; and support administration by managing HR files, payroll, and other internal systems. In the network diagram, these appear as Enterprise Services and Network Management Services, placed in secure zones at the main campus to safeguard sensitive data. </p>
+
+
+
+<p>To access these resources, the branch campuses in Tacoma and Bothell rely on their routers, which connect them back to the main campus servers. Without this setup, the academic, research, and administrative functions across the university’s 500+ buildings and three campuses could not operate.</p>
+
+
+
+<h3>PoE – One Cable, Two Jobs</h3>
+
+
+
+<p>At a large university like the University of Washington, running separate cables for both power and network data to every device would be expensive, complex, and time-consuming. Power over Ethernet (PoE) solves this by allowing a single Ethernet cable to carry not just data, but also electrical power.</p>
+
+
+
+<p>For example, devices such as access points (APs), IP phones, and security cameras can all be powered directly through the same cable that connects them to the network. This eliminates the need for individual power outlets at every installation point—something especially useful when mounting cameras on ceilings or APs in hallways.</p>
+
+
+
+<p>By using PoE, the university can cut down installation costs, reduce the amount of cabling required, and make it far easier to deploy and manage thousands of devices spread across more than 500 buildings. It also allows centralized control of power—meaning IT staff can remotely restart or shut down a device without having to physically access it.</p>
+
+
+
+<h2>Conclusion</h2>
+
+
+
+<p>Hence we can see that at the University of Washington enterprise network, <strong>routers</strong> play two key roles. The <strong>core router</strong> at the Seattle campus connects the branch campuses in Tacoma and Bothell, routing traffic <em>between</em> the different campus networks. At the same time, each campus has its own <strong>internal routers</strong>, which route traffic <em>within</em> the campus—moving data between buildings, classrooms, labs, offices, and departments. This reflects the CCNA <strong>1.1.a Routers</strong> blueprint, showing how they direct traffic both between networks and inside large campus networks.</p>
+
+
+
+<p>Within each building, <strong>switches</strong> connect devices such as computers, labs, and offices, supporting local communication as described in <strong>1.1.b Switches</strong>. Each campus edge is secured by <strong>firewalls</strong> working as IDS, while <strong>IPS</strong> protects sensitive research zones, aligning with <strong>1.1.c Firewalls and IPS</strong>. <strong>Access points</strong> extend Wi-Fi across classrooms and offices (<strong>1.1.d APs</strong>), and <strong>controllers</strong> like WLC and DNA Center centrally manage thousands of APs and automate the entire network (<strong>1.1.e Controllers</strong>).</p>
+
+
+
+<p>The network serves <strong>endpoints</strong> such as laptops, smartphones, and IoT devices (<strong>1.1.f Endpoints</strong>) and relies on <strong>servers</strong> for learning platforms, research databases, grades, and HR systems (<strong>1.1.g Servers</strong>). Finally, <strong>PoE</strong> powers APs, IP phones, and cameras over the same cable, simplifying deployment (<strong>1.1.h PoE</strong>).</p>
+
+
+
+<p>Together, these components form a <strong>Campus Network</strong>, demonstrating how the CCNA <strong>1.1 blueprint</strong> applies in a real-world enterprise environment.</p>
+
+
+<!-- ARTICLE CONTENT END -->
+</div><div class="article-end"><a class="button secondary" href="/blog/">← Browse all articles</a></div></div></main>
+<footer class="site-footer"><div class="shell footer-inner"><div><a class="brand" href="/">DevDan<span>.</span></a><p>Learning, building and documenting.</p></div><div class="footer-links"><a href="/blog/">All articles</a><a href="/about/">About</a><a href="/feed.xml">RSS</a><a href="https://www.linkedin.com/in/daniel-obi-nwosu/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></footer>
+<script src="/assets/js/site.js" defer></script></body></html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My WordPress Blog, Simple CI/CD Project | DevDan</title><meta name="description" content="I discovered that there is a better free host for my blog. My AWS EC2 free tier is close to expiring, hence I had to make a practical decision, keep hosting my WordPress blog in…"><link rel="canonical" href="https://danielawele.link/my-wordpress-blog-simple-ci-cd-project/">
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/css/site.css">
+<meta property="og:type" content="article"><meta property="og:title" content="My WordPress Blog, Simple CI/CD Project"><meta property="article:published_time" content="2026-05-13"><meta property="og:description" content="I discovered that there is a better free host for my blog. My AWS EC2 free tier is close to expiring, hence I had to make a practical decision, keep hosting my WordPress blog in…"><meta property="og:image" content="https://danielawele.link/wp-content/uploads/2026/05/word-press-cicd.png"></head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-inner"><a class="brand" href="/">DevDan<span>.</span></a><nav aria-label="Primary"><a href="/">Home</a><a href="/blog/" aria-current="page">Blog</a><a href="/about/">About</a></nav><a class="header-link" href="https://www.linkedin.com/in/daniel-obi-nwosu/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></header>
+<main id="main"><div class="article-shell"><a class="back-link" href="/blog/">← All articles</a><header class="article-header"><div class="article-kicker"><span class="tag">Beginning in Networking</span><time datetime="2026-05-13">May 13, 2026</time></div><h1>My WordPress Blog, Simple CI/CD Project</h1><div class="byline">By Daniel</div></header><figure class="article-cover"><img src="/wp-content/uploads/2026/05/word-press-cicd.png" alt="You are currently viewing My WordPress Blog, Simple CI/CD Project" decoding="async"></figure><div class="prose article-body" id="article-body">
+<!-- ARTICLE CONTENT START -->
+
+	
+<p>I discovered that there is a better free host for my blog. My AWS EC2 free tier is close to expiring, hence I had to make a practical decision, keep hosting my WordPress blog in the cloud and risk new charges on my card, or I could rethink the entire setup. Since this is a personal technical blog, I did not want to keep paying for a server that mostly serves articles, images, and static page.</p>
+
+
+
+<p>So I moved my WordPress environment from AWS to a hardware server hosted at home. But I don’t want public connections in any capacity coming to my home network. I had to make a change.</p>
+
+
+
+<p>The idea was simple: WordPress would no longer be my public production website. Instead, it became my private development and writing environment. I use it to write, edit, preview, and manage my blog posts. After publishing or updating an article, I use a WordPress plugin called <strong>Staatic</strong> to convert the entire site into static files. Those static files are then copied into my GitHub repository once a day and pushed to GitHub Pages, where the public version of the blog is hosted for free.</p>
+
+
+
+<p>This gave me a simple CI/CD-style workflow. In normal software development or DevOps, CI/CD means changes are built, tested, and delivered automatically or semi-automatically. In my case, the “change” is a new article or an edited blog post. The “build” step is Staatic converting WordPress into static HTML, CSS, JavaScript, and image files. The “delivery” step is pushing those files to GitHub, where GitHub Pages publishes the updated site.</p>
+
+
+
+<p>The biggest benefit is cost control. I no longer need a cloud-hosted WordPress server running all the time just to serve blog posts. My home server is used for development, while GitHub Pages handles the public hosting.</p>
+
+
+
+<p>There is also a security benefit. A normal public WordPress site exposes the login page, admin area, PHP processing, database connection, plugins, and themes to the internet. With this setup, visitors only see the static version of the site. The public website does not need WordPress, PHP, or MySQL to run.</p>
+
+
+
+<p>This setup also helped me implement real infrastructure and DevOps decisions in a practical way. It touches local hosting, static site generation, GitHub version control, deployment, cost optimization, and environment separation. WordPress is my content management system, Staatic is my build tool, GitHub is my version control platform, and GitHub Pages is my deployment target.</p>
+
+
+
+<p>It is not perfect. Features that depend on live WordPress, such as native comments, dynamic search, contact forms, or user login, may not work the same way after static conversion. But for a technical blog, this trade-off is acceptable.</p>
+
+
+
+<p>In the future, I can improve the process by automating the daily copy and push process. For now, it is simple, free, and reliable enough for my needs.</p>
+
+
+
+<p>This project reminded me that good engineering is not always about using the most expensive platform, it about doing the most efficient process that efficiently meets the need!</p>
+
+
+<!-- ARTICLE CONTENT END -->
+</div><div class="article-end"><a class="button secondary" href="/blog/">← Browse all articles</a></div></div></main>
+<footer class="site-footer"><div class="shell footer-inner"><div><a class="brand" href="/">DevDan<span>.</span></a><p>Learning, building and documenting.</p></div><div class="footer-links"><a href="/blog/">All articles</a><a href="/about/">About</a><a href="/feed.xml">RSS</a><a href="https://www.linkedin.com/in/daniel-obi-nwosu/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></footer>
+<script src="/assets/js/site.js" defer></script></body></html>
